@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 118" width="1040" height="118" role="img" aria-labelledby="t d">
+<title id="t">Explore my portfolio</title><desc id="d">Animated link banner with moving blue light across a network of connected points.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#111c31"/><stop offset="1" stop-color="#1b3048"/></linearGradient><style>
+.flow{stroke-dasharray:22 160;animation:flow 6s linear infinite}.pulse{animation:breathe 5s ease-in-out infinite}.arrow{animation:arrow 2.8s ease-in-out infinite}
+@keyframes flow{to{stroke-dashoffset:-182}}@keyframes breathe{0%,100%{opacity:.4}50%{opacity:1}}@keyframes arrow{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}@media(prefers-reduced-motion:reduce){.flow,.pulse,.arrow{animation:none}}
+</style></defs><rect x="1" y="1" width="1038" height="116" rx="17" fill="url(#b)" stroke="#3a4e69" stroke-width="2"/>
+<g fill="none" stroke="#93b6d9" stroke-opacity=".3" stroke-width="2"><path d="M658 18h90l41 41h132M678 100h70l41-41M880 18h54l41 41h45"/></g><path class="flow" d="M658 18h90l41 41h132M678 100h70l41-41M880 18h54l41 41h45" fill="none" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
+<g class="pulse" fill="#67e8f9"><circle cx="748" cy="18" r="4"/><circle cx="748" cy="100" r="4"/><circle cx="789" cy="59" r="6"/></g>
+<text x="38" y="50" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Explore my portfolio</text>
+<text x="39" y="82" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="18">Case studies, live projects, CV and contact details</text>
+<rect x="925" y="31" width="76" height="56" rx="14" fill="#12354a" stroke="#67e8f9" stroke-opacity=".6"/>
+<path class="arrow" d="M948 59h25m-11-11 11 11-11 11" fill="none" stroke="#a5f3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>

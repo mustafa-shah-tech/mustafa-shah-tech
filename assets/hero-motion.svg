@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 344" width="1040" height="344" role="img" aria-labelledby="t d">
+<title id="t">Mustafa Shah — Software Developer &amp; Web Developer</title><desc id="d">A navy developer banner with an orbital system of glowing nodes, slowly moving data traces, floating code window and flowing accent. Motion stops with reduced-motion preferences.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset=".55" stop-color="#101c32"/><stop offset="1" stop-color="#17243e"/></linearGradient>
+<linearGradient id="a"><stop stop-color="#54e6ff"/><stop offset=".6" stop-color="#818cf8"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#4858cd" stop-opacity=".25"/><stop offset="1" stop-color="#4858cd" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#8db9e9" stroke-opacity=".065"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="1038" height="342" rx="21"/></clipPath>
+<style>
+.orbit1{transform-origin:824px 172px;animation:spin 17s linear infinite}
+.orbit2{transform-origin:824px 172px;animation:spin 23s linear infinite reverse}
+.orbit3{transform-origin:824px 172px;animation:spin 31s linear infinite}
+.arc{transform-origin:824px 172px;animation:spin 26s linear infinite}
+.float{animation:float 6s ease-in-out infinite}
+.float2{animation:float 7.5s ease-in-out infinite reverse}
+.beacon{animation:breathe 4.8s ease-in-out infinite}
+.trace{stroke-dasharray:16 180;animation:flow 8s linear infinite}
+.trace2{stroke-dasharray:12 134;animation:flow2 6s linear infinite}
+.shine{animation:glimmer 7s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes breathe{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-196}}
+@keyframes flow2{to{stroke-dashoffset:146}}
+@keyframes glimmer{0%,100%{opacity:.4;transform:translateX(0)}50%{opacity:1;transform:translateX(47px)}}
+@media(prefers-reduced-motion:reduce){.orbit1,.orbit2,.orbit3,.arc,.float,.float2,.beacon,.trace,.trace2,.shine{animation:none}}
+</style></defs>
+<g clip-path="url(#clip)">
+<rect width="1040" height="344" fill="url(#bg)"/><rect width="1040" height="344" fill="url(#grid)"/>
+<ellipse cx="824" cy="172" rx="252" ry="225" fill="url(#glow)"/>
+<g fill="none" stroke="#8295bf" stroke-opacity=".28" stroke-width="1.4">
+<path d="M572 34h108l34 34h39 M594 302h83l44-44h35 M911 69h56l37 37h36 M918 275h58l42-42h22"/>
+<path d="M633 124h46l29 29 M646 221h39l20-20 M967 170h73" stroke-dasharray="3 5"/>
+</g>
+<g fill="none" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"><path class="trace" d="M572 34h108l34 34h39 M594 302h83l44-44h35 M911 69h56l37 37h36"/><path class="trace2" d="M918 275h58l42-42h22 M633 124h46l29 29"/></g>
+<g fill="none"><circle cx="824" cy="172" r="130" stroke="#8fa5d5" stroke-opacity=".22"/><circle cx="824" cy="172" r="103" stroke="#8fa5d5" stroke-opacity=".33" stroke-dasharray="2 7"/><circle cx="824" cy="172" r="77" stroke="#67e8f9" stroke-opacity=".33"/>
+<g class="arc" stroke-width="2.5" stroke-linecap="round"><path d="M824 42a130 130 0 0 1 83 30" stroke="#67e8f9" opacity=".75"/><path d="M824 302a130 130 0 0 1-83-30" stroke="#a78bfa" opacity=".75"/></g></g>
+<g class="orbit1"><circle cx="824" cy="42" r="13" fill="#67e8f9" opacity=".12"/><circle cx="824" cy="42" r="5.5" fill="#67e8f9"/></g>
+<g class="orbit2"><circle cx="927" cy="172" r="12" fill="#c4b5fd" opacity=".16"/><circle cx="927" cy="172" r="5" fill="#c4b5fd"/></g>
+<g class="orbit3"><circle cx="824" cy="302" r="10" fill="#818cf8" opacity=".19"/><circle cx="824" cy="302" r="4" fill="#a5b4fc"/></g>
+<g class="float"><rect x="766" y="116" width="116" height="112" rx="25" fill="#111d34" stroke="#67e8f9" stroke-opacity=".7" stroke-width="1.6"/><rect x="777" y="127" width="94" height="90" rx="17" fill="#0d172a" stroke="#364864"/>
+<g fill="none" stroke="url(#a)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="m809 155-15 16 15 16m30-32 15 16-15 16m-7-41-16 50"/></g></g>
+<g class="float2" transform="translate(0 0)"><rect x="918" y="94" width="64" height="34" rx="8" fill="#142440" stroke="#698bb0"/><path d="M932 106h7l4 5-4 5h-7m15 0h12" stroke="#a5f3fc" fill="none" stroke-width="2" stroke-linecap="round"/></g>
+<g class="float"><rect x="655" y="226" width="64" height="34" rx="8" fill="#142440" stroke="#698bb0"/><path d="M671 244l6-6 6 6 10-10" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="beacon" fill="#67e8f9"><circle cx="680" cy="34" r="3"/><circle cx="677" cy="302" r="3"/><circle cx="1004" cy="106" r="3"/></g>
+<rect x="50" y="51" width="80" height="4" rx="2" fill="#293d5b"/><rect class="shine" x="50" y="51" width="33" height="4" rx="2" fill="url(#a)"/>
+<text x="50" y="126" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="65" fill="#f8fafc" letter-spacing="-2">Mustafa Shah</text>
+<text x="52" y="172" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="600" fill="#a5f3fc">Software Developer &amp; Web Developer</text>
+<text x="52" y="223" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#cbd5e1">Web applications · Desktop tools · Developer utilities</text>
+<text x="52" y="269" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#a7b6cf">Pakistan</text>
+<g transform="translate(52 296)"><rect width="500" height="2" rx="1" fill="#2b4160"/><rect width="142" height="2" rx="1" fill="url(#a)" opacity=".8"/></g>
+</g><rect x="1" y="1" width="1038" height="342" rx="21" fill="none" stroke="#354964" stroke-width="2"/>
+</svg>
