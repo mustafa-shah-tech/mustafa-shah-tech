@@ -78,13 +78,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mustafa-shah-tech&amp;theme=github-dark&amp;v=profile-refresh-20261219&amp;mode=light" />
-    <img src="https://www.gitskins.com/api/section/stack?username=mustafa-shah-tech&amp;theme=github-dark&amp;v=profile-refresh-20261219&amp;mode=dark" width="100%" alt="Live chart of technologies used in public GitHub repositories" />
+    <img src="https://www.gitskins.com/api/section/stack?username=mustafa-shah-tech&amp;theme=github-dark&amp;v=profile-refresh-20261219&amp;mode=dark" width="100%" alt="Auto-updating, repository-weighted chart of technologies detected in my public GitHub repositories" />
   </picture>
 </p>
 
-**Frontend:** HTML, CSS, JavaScript, TypeScript, Astro, React, Next.js  
-**Backend and data:** Node.js, Python, Firebase, Supabase  
-**Development:** Git, GitHub Actions, responsive design, accessibility, testing and deployment
+<p align="center"><sub>Automatically updated from my public GitHub repositories. The animated chart reflects repository-detected technologies rather than a manually maintained skills list.</sub></p>
 
 ## Contribution history
 
