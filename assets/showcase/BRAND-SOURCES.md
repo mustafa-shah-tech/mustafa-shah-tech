@@ -4,7 +4,7 @@ Custom animated card frames and loops are maintained in this profile repository.
 
 | Card | Source |
 | --- | --- |
-| Khaata | [Current app icon](https://github.com/mustafa-shah-tech/khaata/blob/main/assets/icons/icon-192.svg) |
+| Khaata | Updated Khaata brand artwork from the owner's saved `logo.svg` (2026-12-05): blue ledger K with emerald growth arrow. The older Lab Money Tracker flask is no longer used in the showcase. |
 | Portfolio | [MS monogram favicon](https://github.com/mustafa-shah-tech/Portfolio/blob/main/public/favicon.svg) |
 | BazUp Media | [Official gold eagle/navy brand tile](https://github.com/mustafa-shah-tech/BazUp-Media/blob/main/assets/brand/web/brand-tile.svg) |
 | Al-Faisal Perfumes | [Official gold AF monogram](https://github.com/mustafa-shah-tech/alfaisal-perfumes/blob/main/public/brand/logos/monogram-gold.svg) |

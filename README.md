@@ -16,7 +16,7 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mustafa-shah-tech/khaata"><img src="assets/showcase/khaata-brand.svg" width="100%" alt="Khaata — Mobile-first account book for income, expenses and profit." /></a><br />
+      <a href="https://github.com/mustafa-shah-tech/khaata"><img src="assets/showcase/khaata-ledger-brand.svg" width="100%" alt="Khaata — Mobile-first account book for income, expenses and profit." /></a><br />
       <strong><a href="https://github.com/mustafa-shah-tech/khaata">Khaata</a></strong> &nbsp;·&nbsp; <a href="https://mustafa-shah-tech.github.io/khaata/">Open app</a><br />
       <sub>Mobile-first account book for income, expenses and profit.</sub>
     </td>
