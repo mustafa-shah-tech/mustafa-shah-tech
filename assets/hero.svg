@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 300" width="1040" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Mustafa Shah — Software Developer &amp; Web Developer</title>
+  <desc id="desc">Dark navy developer banner with slowly orbiting cyan and violet nodes. Static when reduced motion is requested.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1222"/><stop offset="1" stop-color="#141e36"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#6d64ff" stop-opacity=".28"/><stop offset="1" stop-color="#6d64ff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a5c4fa" stroke-opacity=".065"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1038" height="298" rx="20"/></clipPath>
+    <style>
+      .orbit-a { transform-origin: 828px 148px; animation: orbit 15s linear infinite; }
+      .orbit-b { transform-origin: 828px 148px; animation: orbit 21s linear infinite reverse; }
+      .orbit-c { transform-origin: 828px 148px; animation: orbit 29s linear infinite; }
+      .pulse { animation: pulse 5s ease-in-out infinite; }
+      .trace { stroke-dasharray: 16 156; animation: trace 7s linear infinite; }
+      .spark { animation: pulse 7s ease-in-out infinite alternate; }
+      @keyframes orbit { to { transform: rotate(360deg); } }
+      @keyframes pulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+      @keyframes trace { to { stroke-dashoffset: -172; } }
+      @media (prefers-reduced-motion: reduce) { .orbit-a,.orbit-b,.orbit-c,.pulse,.trace,.spark { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1040" height="300" fill="url(#bg)"/>
+    <rect width="1040" height="300" fill="url(#grid)"/>
+    <ellipse cx="824" cy="144" rx="247" ry="206" fill="url(#glow)"/>
+    <path d="M598 26H692L722 56H778 M616 254H684L729 209H775 M916 56H958L990 88H1039 M915 240H974L1016 198H1040" fill="none" stroke="#859ac3" stroke-opacity=".36" stroke-width="1.5"/>
+    <path class="trace" d="M598 26H692L722 56H778 M616 254H684L729 209H775 M916 56H958L990 88H1039" fill="none" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="828" cy="148" r="113" fill="none" stroke="#94a7da" stroke-opacity=".25"/>
+    <circle cx="828" cy="148" r="86" fill="none" stroke="#a78bfa" stroke-opacity=".45" stroke-dasharray="3 7"/>
+    <circle cx="828" cy="148" r="58" fill="#121d35" stroke="#67e8f9" stroke-opacity=".55" stroke-width="1.5"/>
+    <circle class="pulse" cx="828" cy="148" r="66" fill="none" stroke="#67e8f9" stroke-opacity=".32"/>
+    <g class="orbit-a"><circle cx="828" cy="35" r="6" fill="#67e8f9"/><circle cx="828" cy="35" r="12" fill="#67e8f9" opacity=".17"/></g>
+    <g class="orbit-b"><circle cx="914" cy="148" r="5" fill="#c4b5fd"/><circle cx="914" cy="148" r="10" fill="#a78bfa" opacity=".24"/></g>
+    <g class="orbit-c"><circle cx="828" cy="261" r="4" fill="#c4b5fd"/><circle cx="828" cy="261" r="9" fill="#a78bfa" opacity=".2"/></g>
+    <g fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="m812 131-18 17 18 17m32-34 18 17-18 17m-8-42-16 50"/></g>
+    <g fill="#67e8f9" class="spark"><circle cx="692" cy="26" r="3"/><circle cx="684" cy="254" r="3"/><circle cx="990" cy="88" r="3"/></g>
+    <rect x="48" y="48" width="48" height="4" rx="2" fill="url(#accent)"/>
+    <text x="48" y="118" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="65" fill="#f8fafc" letter-spacing="-2">Mustafa Shah</text>
+    <text x="50" y="162" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" fill="#a5f3fc">Software Developer &amp; Web Developer</text>
+    <text x="50" y="209" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#cbd5e1">Web applications · Desktop tools · Developer utilities</text>
+    <text x="50" y="246" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#a7b6cf">Pakistan</text>
+  </g>
+  <rect x="1" y="1" width="1038" height="298" rx="20" fill="none" stroke="#374867" stroke-width="2"/>
+</svg>
