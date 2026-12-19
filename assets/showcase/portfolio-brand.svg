@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 186" width="510" height="186" role="img" aria-labelledby="t d">
+<title id="t">Portfolio — Developer showcase</title><desc id="d">Animated brand mark representing Portfolio. Astro · TypeScript.</desc>
+<defs><linearGradient id="b" x1="0" x2="1" y2="1"><stop stop-color="#0c1626"/><stop offset="1" stop-color="#172f50"/></linearGradient>
+<radialGradient id="g"><stop stop-color="#67e8f9" stop-opacity=".21"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect x="1" y="1" width="508" height="184" rx="15"/></clipPath>
+<style>
+.loop{transform-origin:404px 93px;animation:orbit 14s linear infinite}
+.float{animation:lift 5.8s ease-in-out infinite}
+.flow{stroke-dasharray:10 94;animation:flow 6s linear infinite}
+.pulse{animation:pulse 4.5s ease-in-out infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-104}}
+@keyframes pulse{0%,100%{opacity:.4}50%{opacity:.9}}
+
+.signal{animation:signal 4s ease-in-out infinite}
+.slide{animation:scan 5s ease-in-out infinite}
+.spark{animation:soft 4.8s ease-in-out infinite}
+.packet{animation:packet 3.8s ease-in-out infinite}
+@keyframes signal{0%,100%{opacity:.35;transform:translateY(0)}50%{opacity:.95;transform:translateY(13px)}}
+@keyframes scan{0%,100%{opacity:0;transform:translateY(0)}20%{opacity:.7}80%{opacity:.7;transform:translateY(34px)}}
+@keyframes soft{0%,100%{opacity:.25}50%{opacity:.85}}
+@keyframes packet{0%,100%{transform:translateX(0);opacity:.4}50%{transform:translateX(24px);opacity:1}}
+@media(prefers-reduced-motion:reduce){.loop,.float,.flow,.pulse,.signal,.slide,.spark,.packet{animation:none}}
+</style></defs>
+<g clip-path="url(#c)"><rect width="510" height="186" fill="url(#b)"/><ellipse cx="405" cy="93" rx="120" ry="110" fill="url(#g)"/>
+<g fill="none" stroke="#67e8f9" stroke-opacity=".22"><circle cx="404" cy="93" r="69"/><circle cx="404" cy="93" r="55" stroke-dasharray="3 6"/><path d="M331 18h24l20 20m65 115 18 17h40"/></g>
+<path class="flow" d="M331 18h24l20 20m65 115 18 17h40" fill="none" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
+<g class="loop"><circle cx="404" cy="24" r="9" fill="#67e8f9" opacity=".16"/><circle cx="404" cy="24" r="4" fill="#67e8f9"/></g>
+<g class="float"><svg x="350" y="39" width="108" height="108" viewBox="0 0 64 64" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+  <title>Mustafa Shah MS monogram</title>
+  <rect width="64" height="64" rx="12" fill="#101b30"/>
+  <path fill="#f4f8ff" d="M5 45 13 19h8l7 14 13-14h9L29 42l-6-1-7-12-4 16z"/>
+  <path fill="#3989ef" d="M58 19h-15c-7 0-11 4-11 9 0 5 4 8 10 8h5c2 0 3 1 2 3-1 2-3 2-6 2H24l-7 5h27c8 0 13-4 13-10 0-5-4-8-10-8h-5c-2 0-3-1-2-2 0-1 2-2 4-2h10z"/>
+</svg></g>
+<rect class="pulse" x="24" y="25" width="25" height="3" rx="1.5" fill="#67e8f9"/>
+<text x="24" y="72" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#f8fafc" letter-spacing="-.5">Portfolio</text>
+<text x="25" y="105" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#c9d7e8">Developer showcase</text>
+<text x="25" y="147" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#67e8f9">Astro · TypeScript</text>
+</g><rect x="1" y="1" width="508" height="184" rx="15" stroke="#3a4e69" fill="none" stroke-width="2"/></svg>

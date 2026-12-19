@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 186" width="510" height="186" role="img" aria-labelledby="t d">
+<title id="t">BazUp Media — Agency website</title><desc id="d">Animated brand mark representing BazUp Media. HTML · CSS · JavaScript.</desc>
+<defs><linearGradient id="b" x1="0" x2="1" y2="1"><stop stop-color="#0c1626"/><stop offset="1" stop-color="#302e21"/></linearGradient>
+<radialGradient id="g"><stop stop-color="#e6c646" stop-opacity=".21"/><stop offset="1" stop-color="#e6c646" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect x="1" y="1" width="508" height="184" rx="15"/></clipPath>
+<style>
+.loop{transform-origin:404px 93px;animation:orbit 14s linear infinite}
+.float{animation:lift 5.8s ease-in-out infinite}
+.flow{stroke-dasharray:10 94;animation:flow 6s linear infinite}
+.pulse{animation:pulse 4.5s ease-in-out infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-104}}
+@keyframes pulse{0%,100%{opacity:.4}50%{opacity:.9}}
+
+.signal{animation:signal 4s ease-in-out infinite}
+.slide{animation:scan 5s ease-in-out infinite}
+.spark{animation:soft 4.8s ease-in-out infinite}
+.packet{animation:packet 3.8s ease-in-out infinite}
+@keyframes signal{0%,100%{opacity:.35;transform:translateY(0)}50%{opacity:.95;transform:translateY(13px)}}
+@keyframes scan{0%,100%{opacity:0;transform:translateY(0)}20%{opacity:.7}80%{opacity:.7;transform:translateY(34px)}}
+@keyframes soft{0%,100%{opacity:.25}50%{opacity:.85}}
+@keyframes packet{0%,100%{transform:translateX(0);opacity:.4}50%{transform:translateX(24px);opacity:1}}
+@media(prefers-reduced-motion:reduce){.loop,.float,.flow,.pulse,.signal,.slide,.spark,.packet{animation:none}}
+</style></defs>
+<g clip-path="url(#c)"><rect width="510" height="186" fill="url(#b)"/><ellipse cx="405" cy="93" rx="120" ry="110" fill="url(#g)"/>
+<g fill="none" stroke="#e6c646" stroke-opacity=".22"><circle cx="404" cy="93" r="69"/><circle cx="404" cy="93" r="55" stroke-dasharray="3 6"/><path d="M331 18h24l20 20m65 115 18 17h40"/></g>
+<path class="flow" d="M331 18h24l20 20m65 115 18 17h40" fill="none" stroke="#e6c646" stroke-width="2" stroke-linecap="round"/>
+<g class="loop"><circle cx="404" cy="24" r="9" fill="#e6c646" opacity=".16"/><circle cx="404" cy="24" r="4" fill="#e6c646"/></g>
+<g class="float"><svg x="350" y="39" width="108" height="108" viewBox="0 0 256 256" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+  <title>BazUp Media emblem on navy</title>
+  <rect width="256" height="256" rx="46" fill="#0a1628"/>
+  <path fill="#d4b100" fill-rule="evenodd" d="M16 68C47 90 83 98 119 99L130 86C136 79 145 77 154 81L168 89L153 97L146 110C180 105 210 91 240 68C232 94 212 114 184 128L216 123C201 141 178 152 155 156L169 177L147 176L128 195L109 176L87 177L101 156C78 152 55 141 40 123L72 128C44 114 24 94 16 68Z"/>
+</svg></g>
+<rect class="pulse" x="24" y="25" width="25" height="3" rx="1.5" fill="#e6c646"/>
+<text x="24" y="72" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#f8fafc" letter-spacing="-.5">BazUp Media</text>
+<text x="25" y="105" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#c9d7e8">Agency website</text>
+<text x="25" y="147" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#e6c646">HTML · CSS · JavaScript</text>
+</g><rect x="1" y="1" width="508" height="184" rx="15" stroke="#3a4e69" fill="none" stroke-width="2"/></svg>

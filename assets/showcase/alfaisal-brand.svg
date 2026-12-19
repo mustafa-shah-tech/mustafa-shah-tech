@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 186" width="510" height="186" role="img" aria-labelledby="t d">
+<title id="t">Alfaisal Perfumes — Fragrance catalog</title><desc id="d">Animated brand mark representing Alfaisal Perfumes. Next.js · Firebase.</desc>
+<defs><linearGradient id="b" x1="0" x2="1" y2="1"><stop stop-color="#0c1626"/><stop offset="1" stop-color="#34301d"/></linearGradient>
+<radialGradient id="g"><stop stop-color="#f9d990" stop-opacity=".21"/><stop offset="1" stop-color="#f9d990" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect x="1" y="1" width="508" height="184" rx="15"/></clipPath>
+<style>
+.loop{transform-origin:404px 93px;animation:orbit 14s linear infinite}
+.float{animation:lift 5.8s ease-in-out infinite}
+.flow{stroke-dasharray:10 94;animation:flow 6s linear infinite}
+.pulse{animation:pulse 4.5s ease-in-out infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-104}}
+@keyframes pulse{0%,100%{opacity:.4}50%{opacity:.9}}
+
+.signal{animation:signal 4s ease-in-out infinite}
+.slide{animation:scan 5s ease-in-out infinite}
+.spark{animation:soft 4.8s ease-in-out infinite}
+.packet{animation:packet 3.8s ease-in-out infinite}
+@keyframes signal{0%,100%{opacity:.35;transform:translateY(0)}50%{opacity:.95;transform:translateY(13px)}}
+@keyframes scan{0%,100%{opacity:0;transform:translateY(0)}20%{opacity:.7}80%{opacity:.7;transform:translateY(34px)}}
+@keyframes soft{0%,100%{opacity:.25}50%{opacity:.85}}
+@keyframes packet{0%,100%{transform:translateX(0);opacity:.4}50%{transform:translateX(24px);opacity:1}}
+@media(prefers-reduced-motion:reduce){.loop,.float,.flow,.pulse,.signal,.slide,.spark,.packet{animation:none}}
+</style></defs>
+<g clip-path="url(#c)"><rect width="510" height="186" fill="url(#b)"/><ellipse cx="405" cy="93" rx="120" ry="110" fill="url(#g)"/>
+<g fill="none" stroke="#f9d990" stroke-opacity=".22"><circle cx="404" cy="93" r="69"/><circle cx="404" cy="93" r="55" stroke-dasharray="3 6"/><path d="M331 18h24l20 20m65 115 18 17h40"/></g>
+<path class="flow" d="M331 18h24l20 20m65 115 18 17h40" fill="none" stroke="#f9d990" stroke-width="2" stroke-linecap="round"/>
+<g class="loop"><circle cx="404" cy="24" r="9" fill="#f9d990" opacity=".16"/><circle cx="404" cy="24" r="4" fill="#f9d990"/></g>
+<g class="float"><svg x="350" y="39" width="108" height="108" viewBox="470 166 586 654" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><title>Al-Faisal AF monogram</title><defs></defs><g fill="#CBA044" fill-rule="evenodd"><path d="M768 178L825 231L863 249L825 306L759 305L756 217L728 244L744 304L710 307L672 249L709 232L712 245L691 254L714 300L729 297L712 232Z M825 232L802 296L819 300L845 253L823 245Z"/><path d="M703 331C726 314 810 314 832 331Q835 335 830 335H706Q700 335 703 331Z"/><path d="M691 350H844Q848 350 848 354V356Q848 359 844 359H691Q687 359 687 356V354Q687 350 691 350Z"/><path d="M698 374L778 554Q755 572 727 588C700 601 664 596 630 608C578 625 557 669 536 711C525 735 529 748 547 760C587 787 653 782 711 752C671 787 622 805 575 802C517 798 479 767 481 721C482 686 498 657 527 637C503 667 494 700 515 732L698 374Z M670 454L572 638C605 603 641 589 686 585Q708 583 724 579L670 454Z"/><path d="M777 385H1014L1022 467Q1023 477 1018 475Q1015 474 1012 463C994 411 955 392 893 393H856C852 423 855 474 857 510C836 519 817 529 802 540L803 469C803 429 798 395 777 385Z"/><path d="M621 622C676 645 723 624 781 583C850 534 903 502 950 506C989 509 1023 528 1044 547C1009 525 977 509 933 516C886 524 845 557 802 591C733 647 688 661 621 622Z"/><path d="M705 668C761 662 804 634 850 593C901 548 944 522 990 524C1012 525 1031 535 1044 547C1005 528 974 534 936 555C905 571 880 599 858 622C914 626 962 635 982 589V689Q980 693 978 686C963 637 921 630 857 633C855 675 855 726 858 758C861 784 878 798 909 808H746C773 799 793 780 790 753C787 731 767 692 754 662C737 666 722 669 705 668Z"/></g></svg></g>
+<rect class="pulse" x="24" y="25" width="25" height="3" rx="1.5" fill="#f9d990"/>
+<text x="24" y="72" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#f8fafc" letter-spacing="-.5">Alfaisal Perfumes</text>
+<text x="25" y="105" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#c9d7e8">Fragrance catalog</text>
+<text x="25" y="147" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#f9d990">Next.js · Firebase</text>
+</g><rect x="1" y="1" width="508" height="184" rx="15" stroke="#3a4e69" fill="none" stroke-width="2"/></svg>

@@ -16,43 +16,43 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mustafa-shah-tech/khaata"><img src="assets/showcase/khaata.svg" width="100%" alt="Khaata — Mobile-first account book for income, expenses and profit." /></a><br />
+      <a href="https://github.com/mustafa-shah-tech/khaata"><img src="assets/showcase/khaata-brand.svg" width="100%" alt="Khaata — Mobile-first account book for income, expenses and profit." /></a><br />
       <strong><a href="https://github.com/mustafa-shah-tech/khaata">Khaata</a></strong> &nbsp;·&nbsp; <a href="https://mustafa-shah-tech.github.io/khaata/">Open app</a><br />
       <sub>Mobile-first account book for income, expenses and profit.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mustafa-shah-tech/Portfolio"><img src="assets/showcase/portfolio.svg" width="100%" alt="Portfolio — Developer site with case studies, demos and downloadable CVs." /></a><br />
+      <a href="https://github.com/mustafa-shah-tech/Portfolio"><img src="assets/showcase/portfolio-brand.svg" width="100%" alt="Portfolio — Developer site with case studies, demos and downloadable CVs." /></a><br />
       <strong><a href="https://github.com/mustafa-shah-tech/Portfolio">Portfolio</a></strong> &nbsp;·&nbsp; <a href="https://portfolio.musstafashah.workers.dev/">Visit site</a><br />
       <sub>Developer site with case studies, demos and downloadable CVs.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mustafa-shah-tech/BazUp-Media"><img src="assets/showcase/bazup.svg" width="100%" alt="BazUp Media — Agency website with service pages, portfolio and contact features." /></a><br />
+      <a href="https://github.com/mustafa-shah-tech/BazUp-Media"><img src="assets/showcase/bazup-brand.svg" width="100%" alt="BazUp Media — Agency website with service pages, portfolio and contact features." /></a><br />
       <strong><a href="https://github.com/mustafa-shah-tech/BazUp-Media">BazUp Media</a></strong> &nbsp;·&nbsp; <a href="https://www.bazupmedia.online/">Visit site</a><br />
       <sub>Agency website with service pages, portfolio and contact features.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mustafa-shah-tech/alfaisal-perfumes"><img src="assets/showcase/alfaisal.svg" width="100%" alt="Alfaisal Perfumes — Fragrance catalog, quote requests and an authenticated admin panel." /></a><br />
+      <a href="https://github.com/mustafa-shah-tech/alfaisal-perfumes"><img src="assets/showcase/alfaisal-brand.svg" width="100%" alt="Alfaisal Perfumes — Fragrance catalog, quote requests and an authenticated admin panel." /></a><br />
       <strong><a href="https://github.com/mustafa-shah-tech/alfaisal-perfumes">Alfaisal Perfumes</a></strong><br />
       <sub>Fragrance catalog, quote requests and an authenticated admin panel.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mustafa-shah-tech/devtoolbox"><img src="assets/showcase/devtoolbox.svg" width="100%" alt="DevToolbox — Browser-based text utilities, formatters and converters." /></a><br />
+      <a href="https://github.com/mustafa-shah-tech/devtoolbox"><img src="assets/showcase/devtoolbox-brand.svg" width="100%" alt="DevToolbox — Browser-based text utilities, formatters and converters." /></a><br />
       <strong><a href="https://github.com/mustafa-shah-tech/devtoolbox">DevToolbox</a></strong> &nbsp;·&nbsp; <a href="https://mustafa-shah-tech.github.io/devtoolbox/">Open tools</a><br />
       <sub>Browser-based text utilities, formatters and converters.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mustafa-shah-tech/LanDrop"><img src="assets/showcase/landrop.svg" width="100%" alt="LanDrop — Local-network file transfers with QR-code access." /></a><br />
+      <a href="https://github.com/mustafa-shah-tech/LanDrop"><img src="assets/showcase/landrop-brand.svg" width="100%" alt="LanDrop — Local-network file transfers with QR-code access." /></a><br />
       <strong><a href="https://github.com/mustafa-shah-tech/LanDrop">LanDrop</a></strong><br />
       <sub>Local-network file transfers with QR-code access.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mustafa-shah-tech/Pixel-Inspector-Pro"><img src="assets/showcase/pixel.svg" width="100%" alt="Pixel Inspector Pro — Windows utility for inspecting Android devices through ADB." /></a><br />
+      <a href="https://github.com/mustafa-shah-tech/Pixel-Inspector-Pro"><img src="assets/showcase/pixel-brand.svg" width="100%" alt="Pixel Inspector Pro — Windows utility for inspecting Android devices through ADB." /></a><br />
       <strong><a href="https://github.com/mustafa-shah-tech/Pixel-Inspector-Pro">Pixel Inspector Pro</a></strong><br />
       <sub>Windows utility for inspecting Android devices through ADB.</sub>
     </td>
@@ -95,7 +95,7 @@
   </picture>
 </p>
 
-<p><sub>Live data graphics are provided by GitSkins and may be cached independently. Project artwork is an illustration, not a screenshot.</sub></p>
+<p><sub>Live data graphics are provided by GitSkins and may be cached independently. Project artwork uses existing brand marks. <a href="assets/showcase/BRAND-SOURCES.md">Logo sources and credits</a>.</sub></p>
 
 ## Connect
 
